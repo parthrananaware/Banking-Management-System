@@ -1,0 +1,4 @@
+D:\Java codes\Java Codes\OOP Project\Banking-Management-System-master\src
+//these should be the path
+//java -cp ".;C:\mysql-connector-j-9.3.0.jar" BankingManagementSystem.BankingApp
+//and run 
